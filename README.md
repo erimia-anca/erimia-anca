@@ -1,4 +1,4 @@
-## ✦ Hey! I'm Anca 🐇
+## ✦ Hey! I'm Anca
 
 I'm a Computer Science student at the National University of Science and Technology POLITEHNICA Bucharest, studying in French.
 
